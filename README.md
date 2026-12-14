@@ -72,7 +72,7 @@ query plans, queue semantics, why the p99 looks like that.
 ┌─ stats ──────────────────────────────────────────────────────┐
 │                                                              │
 │  REPOS       31      STARS        5      FOLLOWERS   21      │
-│  COMMITS    214      PRS          7      ISSUES      13      │
+│  COMMITS    213      PRS          7      ISSUES      13      │
 │                                                              │
 │  TypeScript  ████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░   21.6 %   │
 │  Go          ███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   20.0 %   │
@@ -81,7 +81,7 @@ query plans, queue semantics, why the p99 looks like that.
 │  Dart        ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    9.5 %   │
 │                                                              │
 │  commits · prs · issues over the last 12 months              │
-│  updated 2026-11-28 19:34 UTC                                │
+│  updated 2026-12-14 03:20 UTC                                │
 └──────────────────────────────────────────────────────────────┘
 ```
 
